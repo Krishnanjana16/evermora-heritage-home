@@ -1,0 +1,1 @@
+export const STAYVISTA_URL = 'https://www.stayvista.com/villa/evermora-heritage-home?checkin=2026-12-28&checkout=2026-12-29&adult=2&child=0&infant=0&pax_selected=false&rooms_booked=6&reference_number=prop6a9e9fb92d857npgua68&from=card'
